@@ -50,6 +50,8 @@ If you click 'NO', you will be redirected to the home page.
 
 You can filter contacts by first name, last name or both. To do this, fill out the fields located at the top of the page that say 'name' and 'last name'. If any field is left blank then filtering by that field is simply left out.  
 
+The filter is a partial match. It's also case-insensitive.
+
 Click 'FILTER' to filter the contacts. 
 
 Click the 'CLEAR FILTER' button to return to the original, unfiltered list.
