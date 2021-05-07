@@ -48,7 +48,7 @@ If you click 'no', you will be redirected to the home page.
 
 ## Filtering contacts:
 
-You can filter contacts by first name, last name or both. To do this, fill out the fields located at the top of the page that say 'name' and 'last name'. 
+You can filter contacts by first name, last name or both. To do this, fill out the fields located at the top of the page that say 'name' and 'last name'. If any field is left blank then filtering by that field is simply left out.  
 
 Click submit to filter the contacts. 
 
