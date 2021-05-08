@@ -22,25 +22,27 @@ If one or more fields did not meet the criteria, you will be redirected to a pag
 
 ## Reading a contact:
 
-Click the 'VIEW' button next to any contact.
+Click any contact.
 
 You will be redirected to a page with the contact's full information.
+
+Click the 'DEL' button or the 'MOD' button to either delete or update (modify) the contact.
 
 Click the 'HOME' button to be redirected to the home page.
 
 ## Updating contact:
 
-Click the 'MOD' button next to any contact. You will be redirected to another page with a form filled with the contact's information.
+Click the 'MOD' button when reading any contact. You will be redirected to another page with a form filled with the contact's information.
 
 When modifying the existing information, keep in mind that the data should meet the criteria described in the 'Creating a contact' section.
 
-Click submit to update the contact's information. You will be redirected to the home page if all of the fields met the criteria.
+Click 'SUBMIT' to update the contact's information. You will be redirected to the home page if all of the fields met the criteria.
 
 If one or more fields did not meet the criteria, you will be redirected to a page with the fields that did not pass.
 
 ## Deleting a contact:
 
-Click the 'DEL' button next to any contact. You will be taken to a page that asks you to confirm the deletion of the contact.
+Click the 'DEL' button when reading any contact. You will be taken to a page that asks you to confirm the deletion of the contact.
 
 If you click 'YES', you will be redirected to a page that shows a success message.
 
